@@ -1,0 +1,5 @@
+method,threshold
+AE + missing check,0.035495067015290205
+AE only,0.035495067015290205
+Z-score,1.9849501977142505
+Isolation Forest,0.5501047516070608
